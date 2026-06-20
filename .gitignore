@@ -1,0 +1,13 @@
+# Bỏ qua các thư mục chứa file biên dịch
+bin/
+obj/
+
+# Bỏ qua file cấu hình của các IDE
+.vscode/
+*.cbp
+*.depend
+*.layout
+
+# Bỏ qua các file thực thi
+Sort_ChanLeTangDan
+*.exe
